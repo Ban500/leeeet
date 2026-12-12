@@ -9,7 +9,6 @@ void displayVector(const vector<int> & vec){
     cout << endl;
 }
 
-
 int Partition(vector<int> &numbers, int lowIndex, int highIndex) {
     int temp, midpoint, pivot;
     midpoint = lowIndex + (highIndex - lowIndex) / 2;
@@ -50,7 +49,6 @@ void quicksort(vector<int> & numbers, int lowIndex, int highIndex){
     quicksort(numbers, lowIndex, lowEndIndex);
     quicksort(numbers, lowEndIndex + 1, highIndex);
 }
-
 
 int main() {
 
