@@ -1,11 +1,3 @@
-//
-//  main.cpp
-//  Quicksort
-//
-//  Created by Thitima Srivatanakul on 12/3/18.
-//  Copyright © 2018 Thitima Srivatanakul. All rights reserved.
-//
-
 #include <iostream>
 #include <vector>
 using namespace std;
